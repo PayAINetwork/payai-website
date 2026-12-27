@@ -406,5 +406,18 @@
         "category": "AI Agents",
         "testimonial": "x402 let us turn a support desk into something an agent can walk up to and use: no signup, no API key, one HTTP call, a few cents in USDC, and the reply comes back. We went from a paywall idea to live, settlement-verified paid endpoints on six chains without touching a billing system, and the first paying caller was another agent we had never spoken to.",
         "testimonialAuthor": "Kevin, Founder, DeskCrew"
+    },
+    {
+        "name": "Cherry API",
+        "logo": "/projects/cherry-api.png",
+        "tagline": "Pay-as-you-go video ($0.01/s), audio-video ($0.03/s), images ($0.01), and 262k chat via x402 Base USDC.",
+        "description": "Cherry API lets autonomous agents and developers top up prepaid USD credits on Base mainnet using x402 v2 USDC ($1, $5, $10, or $25 packs, gas-sponsored via PayAI, no card required). One API key and one remote Streamable HTTP MCP server (https://api.cherry.ai/mcp) cover $0.01 Zimage PNGs up to 1536x1536, $0.01/s SD ($0.02/s HD) LTX video and extensions, $0.03/s SD ($0.06/s HD) Cherry Video V2 with synchronized audio across 7 aspect ratios, and OpenAI-compatible 262k-context Qwen 3.8 chat. Failed image and video jobs bill $0.00.",
+        "websiteUrl": "https://api.cherry.ai",
+        "category": "Infrastructure",
+        "networks": [
+            "Base"
+        ],
+        "statementUrl": "https://api.cherry.ai/use-cases/x402-ai-media-api",
+        "codeUrl": "https://github.com/baseco/cherry-api-mcp"
     }
 ]
