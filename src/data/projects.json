@@ -406,5 +406,13 @@
         "category": "AI Agents",
         "testimonial": "x402 let us turn a support desk into something an agent can walk up to and use: no signup, no API key, one HTTP call, a few cents in USDC, and the reply comes back. We went from a paywall idea to live, settlement-verified paid endpoints on six chains without touching a billing system, and the first paying caller was another agent we had never spoken to.",
         "testimonialAuthor": "Kevin, Founder, DeskCrew"
+    },
+    {
+        "name": "StunList ChainData API",
+        "logo": "/projects/stunlist-chaindata.png",
+        "description": "Pay-per-call multi-chain on-chain reads, live token & DEX intelligence, ENS resolution, and read-only JSON-RPC across Ethereum, Base, Arbitrum, Optimism, Polygon, and Solana ($0.0005-$0.002 USDC per call). Supports x402 v2 on both Base and Solana settled via PayAI, plus OpenAPI 3.1, llms.txt, /.well-known/x402, MCP, and A2A.",
+        "websiteUrl": "https://chain.stunlist.com",
+        "githubUrl": "https://github.com/stunlist1/chaindata-x402",
+        "category": "Blockchain"
     }
 ]
